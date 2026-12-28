@@ -77,7 +77,9 @@ Atility is also an MCP server. Register it in **Settings › Assistant** with on
 
 ## Privacy
 
-Atility runs entirely on your Mac. It sends nothing anywhere — unless you use the assistant, which shares only file names, paths, sizes and dates with Claude, and file contents only after you allow it for specific files.
+Atility scans and explains your files on your Mac and shares nothing about them, unless you use the assistant. The assistant shares file names, paths, sizes and dates with Claude, and file contents only after you allow it for specific files.
+
+Every six hours Atility asks GitHub whether there is a new version. The request contains nothing about you or your files, and you can turn it off under **Settings › Allgemein › Automatisch aktualisieren**.
 
 ## License and EULA
 
