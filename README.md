@@ -101,7 +101,7 @@ provides access to the texts and does not record agreement.
 
 ## Language
 
-The app is currently in German. English is coming in version 1.2.
+The app is currently in German.
 
 ---
 
