@@ -95,7 +95,7 @@ entitlements, and third-party notices remain unaffected, including rights in
 reused material.
 
 Future app builds include these documents for offline reading in **Atility ›
-License & EULA…** and **Settings › General**. Existing release downloads remain
+License & EULA…** and **Settings › About**. Existing release downloads remain
 unchanged; this documentation update publishes no new app version. The reader
 provides access to the texts and does not record agreement.
 
